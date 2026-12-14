@@ -2,7 +2,7 @@
 
 namespace Pbo\Marketplace;
 
-trait Produk{
+trait Produk {
 
     //property
     private string $kode;
@@ -14,7 +14,7 @@ trait Produk{
     public const PAJAK = 0.11;
 
     public function __construct() {
-
+    
     }
 
     //setter
@@ -22,12 +22,10 @@ trait Produk{
         $this->kode = $kode;
         return $this;
     }
-
     public function setNama($nama) {
         $this->nama = $nama;
         return $this;
     }
-
     public function setHarga($harga) {
         if ($harga < 0) {
             echo "Harga tidak boleh 0";
@@ -36,7 +34,6 @@ trait Produk{
         $this->harga = $harga;
         return $this;
     }
-
     public function setStok($stok) {
         if ($stok < 0) {
             echo "Stok tidak boleh 0";
@@ -50,22 +47,20 @@ trait Produk{
     public function getKode() {
         return $this->kode;
     }
-
     public function getNama() {
         return $this->nama;
     }
-
     public function getHarga() {
         return $this->harga;
     }
-
     public function getStok() {
         return $this->stok;
     }
+    
 
-    public function PAJAK() {
-        return self::PAJAK * 100; //11
-    }
+        public function PAJAK() {
+            return self::PAJAK * 100; //11
+        }
 
     public function total()
     {

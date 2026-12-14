@@ -1,6 +1,6 @@
 <?php
 
-//panggil file PropertyConstant
+#panggil file property constant
 require('./PropertyConstant.php');
 
 use Pbo\Marketplace\Produk;
@@ -8,9 +8,12 @@ use Pbo\Marketplace\Produk;
 //object
 $produk = new Produk();
 
-$produk->setKode("P0001")->setNama("Laptop")->setHarga(10000000)->setStok(5);
+$produk->setKode("P001")
+        ->setNama("Laptop")
+        ->setHarga(10000000)
+        ->setStok(5);
 
-//hasil
+//hasi
 echo "Produk: " . $produk->getNama();
 echo "<br>";
 
